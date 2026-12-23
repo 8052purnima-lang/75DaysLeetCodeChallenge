@@ -23,16 +23,16 @@ public:
                 int height = heights[st.top()];
                 st.pop();
 
-                int width;
+                int w;
 
                 if (st.empty()) {
-                    width = i;
+                    w = i;
                 }
                 else {
-                    width = i - st.top() - 1;
+                    w = i - st.top() - 1;
                 }
 
-                int area = height * width;
+                int area = height * w;
 
                 ans = max(ans, area);
             }
